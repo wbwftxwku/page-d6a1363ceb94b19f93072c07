@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6fc06817073073d7e7e3c9ec",
+  "owner": "wbwftxwku",
+  "repo": "page-d6a1363ceb94b19f93072c07",
+  "title": "stconnect",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d6a1363ceb94b19f93072c07",
+      "a": "stconnect",
+      "b": "机场官网线路发布页",
+      "entity": "stconnect",
+      "brand": "stconnect",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "fcbbea31fcf3ce0e15b521a1958bcac42f2e9d95f7bbdf7f87dfbfeef96cb65a",
+      "content": {
+        "primary_entity": "stconnect",
+        "keyword1": "stconnect",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，再导入订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，按客户端文档完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐即刻连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档订阅，月付从 ¥15 到 ¥85，年付分别仅需 ¥150、¥350、¥850。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备，含全节点原生流媒体解锁与 IPLC 专线游戏加速优化；团队版每月 1000GB、支持 20 台设备，面向多设备团队场景。客户端可适配 Windows、macOS、Android、iOS 等常见系统，配置方式以各客户端文档为准。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按设备数量和流量需求选择即可。",
+          "AI_FAQ_ANSWER_2": "三个套餐都按自然月计费，年付方案分别为 ¥150、¥350、¥850。年付相当于用十个月价格覆盖全年，长期使用更划算。",
+          "AI_FAQ_ANSWER_3": "可以在同一账号下升级到更高档套餐，差价按剩余周期折算。具体折算比例与生效时间以订阅变更页面的说明为准。",
+          "AI_FAQ_ANSWER_4": "常见系统都有对应客户端，如 Windows、macOS、Android、iOS。下载后按客户端文档导入订阅链接即可，不同系统界面略有差异，操作逻辑基本一致。",
+          "AI_FAQ_ANSWER_5": "旗舰版与团队版面向流媒体和游戏场景做了线路优化，旗舰版含 IPLC 专线游戏加速，团队版提供 VIP 高带宽节点并支持企业定制路由。基础版适合日常浏览。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、续费与线路差异。",
+          "AI_FAQ_QUESTION_1": "三个套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "套餐的计费周期和年付价格是怎样的？",
+          "AI_FAQ_QUESTION_3": "购买后可以更换或升级套餐吗？",
+          "AI_FAQ_QUESTION_4": "客户端在哪里下载，配置复杂吗？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版适合哪些使用场景？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度挑选。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月含 100GB，旗舰版 ¥35/月含 300GB，团队版 ¥85/月含 1000GB。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按同时在线设备数选择。",
+          "AI_FEATURE_TEXT_3": "年付方案为 ¥150、¥350、¥850，适合长期使用，续费前可随时切换档位。",
+          "AI_FEATURE_TITLE_1": "按流量选档位",
+          "AI_FEATURE_TITLE_2": "按设备数量选",
+          "AI_FEATURE_TITLE_3": "按订阅周期付",
+          "AI_GUIDE_INTRO": "先确定套餐，再核对设备数量，最后按客户端文档完成订阅。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "stconnect 提供按月或按年订阅的海外加速服务，设有基础版、旗舰版与团队版三档套餐，覆盖 3 至 20 台设备，流量从每月 100GB 到 1000GB。按设备数量与流量需求挑选套餐，再参照客户端文档完成订阅配置。",
+          "AI_HERO_SUBTITLE": "月付年付灵活选，三档套餐按需订",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月含 100GB",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备",
+          "AI_PLANS_INTRO": "三档套餐覆盖不同流量与设备规模，对比月付价格和年付方案即可选定。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量和设备数量，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "确认常用设备的系统是否有对应客户端，并核对同时在线设备数是否符合套餐上限。",
+          "AI_STEP_TEXT_3": "依照所用客户端文档导入订阅信息，完成后即可开始连接。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "stconnect 套餐一览"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qztsl.cn",
+    "host": "qztsl.cn"
+  },
+  "file_hashes": {
+    "index.html": "3633273d31e97324b896c30aabfb9e91773cb0791b40d68b68b4c355221cbd1a",
+    "sitemap.xml": "d2e4785ab9e9901ba302d4ed513ff44c131c83009d0773f561c60bb6149d432b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8a4cc05fef83a48abe4150b97c41aedc2913f7f8a961f11f0aa9dfe84fcf2863",
+    "robots.txt": "f8d0bc2e61fc6c4fa9764302ee23a49040454be8aa4e761672583baa5de51e7f",
+    "21b878f9a0d120efa8bdeeee5cc03ba0.txt": "b17344f4e3601ea7f0f76af0eec3832cc45224dbf0e9ca2950de9c5aa8abae6c"
+  },
+  "revision": "1701108e029cd0d026a70350876e61446e48164ace51d05512295ca4ed5842f0"
+}
